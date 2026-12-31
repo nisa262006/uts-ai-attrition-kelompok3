@@ -6,7 +6,7 @@ Program Studi Sistem Informasi, STMIK Tazkia
 | Nama | NIM | Tugas |
 |---|---|---|
 | Rahma fitria tunnisa | 241572010009 | Karyawan Keluar: data dan segmentasi |
-| [isi] | [isi] | Karyawan Keluar: model dan evaluasi |
+| Rackisha Dhia | 241572010011 | Karyawan Keluar: model dan evaluasi |
 | [isi] | [isi] | Nilai Akhir Siswa |
 | [isi] | [isi] | Nilai Akhir Siswa |
 
