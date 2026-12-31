@@ -38,7 +38,7 @@ Tiga model, masing-masing dalam `Pipeline` bersama preprocessing yang sama:
 | Model | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
 | Decision Tree | 0,745 | 0,332 | 0,547 | 0,410 |
-| Random Forest | 0,831 | 0,476 | 0,453 | 0,458 |
+| Random Forest | 0,857 | 0,590 | 0,379 | 0,455 |
 | XGBoost | 0,798 | 0,424 | 0,647 | 0,508 |
 
 Data uji (294 karyawan, 47 keluar):
@@ -46,7 +46,7 @@ Data uji (294 karyawan, 47 keluar):
 | Model | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
 | Decision Tree | 0,714 | 0,277 | 0,489 | 0,354 |
-| Random Forest | 0,813 | 0,429 | 0,511 | 0,466 |
+| Random Forest | 0,820 | 0,417 | 0,319 | 0,361 |
 | XGBoost | 0,786 | 0,397 | 0,660 | 0,496 |
 | Selalu tebak No | 0,840 | 0 | 0 | 0 |
 
@@ -54,7 +54,7 @@ Data uji (294 karyawan, 47 keluar):
 
 **Accuracy vs recall:** selalu menebak "No" menghasilkan accuracy 0,840, lebih tinggi dari ketiga model, tetapi tidak menemukan satu pun karyawan yang keluar. XGBoost menemukan 31 dari 47 (recall 0,660). Harganya, ada 47 karyawan yang ditandai berisiko padahal bertahan.
 
-**Overfitting (F1 latih vs uji):** Decision Tree 0,534 vs 0,354; Random Forest 0,827 vs 0,466; XGBoost 0,640 vs 0,496. Selisih XGBoost paling kecil. Sebagai pembanding, pohon tanpa batas kedalaman mendapat 1,000 vs 0,337.
+**Overfitting (F1 latih vs uji):** Decision Tree 0,534 vs 0,354; Random Forest 0,839 vs 0,361; XGBoost 0,640 vs 0,496. Selisih XGBoost paling kecil. Sebagai pembanding, pohon tanpa batas kedalaman mendapat 1,000 vs 0,337.
 
 ## 7. Segmentasi K-Means (K=5)
 | Segmen | Jumlah | Umur | Gaji bulanan | Masa kerja | Keluar |
